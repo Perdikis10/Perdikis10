@@ -25,8 +25,8 @@ We make Alysis, an AI app for Mac, Windows, Linux, iOS and Android. You can chat
 
 **[Alysis Benchmark](https://alysisai.com/benchmark)** ranks AI models using published test results.
 
-### Before this
+### About me
 
-I studied mechanical engineering at the National Technical University of Athens. I grew up in a small village near Sparta, loved maths from the age of four and spent my teens in competitive gaming.
+I’m in my final year of mechanical engineering at the National Technical University of Athens (NTUA). I grew up in a small village near Sparta, loved maths from the age of four and spent my teens in competitive gaming.
 
 [Website](https://perdikis10.github.io) · [X](https://x.com/0xRemakw) · [LinkedIn](https://www.linkedin.com/in/perdikisp_/)
